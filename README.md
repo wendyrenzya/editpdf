@@ -2,6 +2,12 @@
 
 Ganti kalimat di PDF yang sudah jadi, dengan font yang sama dan baris disusun ulang.
 
+## Contoh hasil
+
+Atas sebelum, bawah sesudah: "Senin sampai Sabtu" diganti "Selasa sampai Minggu", lalu barisnya disusun ulang.
+
+![Sebelum dan sesudah](docs/contoh.png)
+
 ## Pakai
 
 ```sh
